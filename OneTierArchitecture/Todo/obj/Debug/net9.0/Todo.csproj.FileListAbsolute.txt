@@ -1,0 +1,14 @@
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\bin\Debug\net9.0\Todo.exe
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\bin\Debug\net9.0\Todo.deps.json
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\bin\Debug\net9.0\Todo.runtimeconfig.json
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\bin\Debug\net9.0\Todo.dll
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\bin\Debug\net9.0\Todo.pdb
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.AssemblyInfoInputs.cache
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.AssemblyInfo.cs
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.csproj.CoreCompileInputs.cache
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.dll
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\refint\Todo.dll
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.pdb
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\Todo.genruntimeconfig.cache
+C:\Users\danhn\kientructhietkephanmem\OneTierArchitecture\Todo\obj\Debug\net9.0\ref\Todo.dll
